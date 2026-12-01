@@ -1,1 +1,9 @@
 .env
+
+# dependencies are installed per machine, never committed
+node_modules/
+frontend/node_modules/
+
+# build output and logs
+frontend/dist/
+npm-debug.log*
