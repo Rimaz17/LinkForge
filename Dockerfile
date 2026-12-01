@@ -4,17 +4,15 @@ FROM node:18
 # Set working directory inside container
 WORKDIR /app
 
-# Copy package files
+# Install exactly the locked production dependencies
 COPY package*.json ./
+RUN npm ci --omit=dev
 
-# Install dependencies
-RUN npm install
-
-# Copy all project files
+# Copy the API source (see .dockerignore for what stays out)
 COPY . .
 
 # Expose port
 EXPOSE 5000
 
 # Start server
-CMD ["npm", "run", "dev"]
+CMD ["npm", "start"]

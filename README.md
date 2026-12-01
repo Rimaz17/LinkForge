@@ -93,6 +93,8 @@ docker-compose up --build
 
 Backend API runs on `http://localhost:5000`
 
+PostgreSQL and Redis run inside Docker and are reachable only by the API, so they never clash with a PostgreSQL or Redis already running on your machine.
+
 ### 3. Install frontend dependencies
 
 ```bash

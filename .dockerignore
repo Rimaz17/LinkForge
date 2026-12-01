@@ -1,0 +1,9 @@
+# Install dependencies inside the image, never copy them in from the host.
+node_modules
+frontend
+.git
+.env
+npm-debug.log*
+Dockerfile
+docker-compose.yml
+README.md
